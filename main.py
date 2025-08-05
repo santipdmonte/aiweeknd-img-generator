@@ -10,16 +10,21 @@ load_dotenv()
 
 client = OpenAI()
 
-img = open("img.png", "rb")
-save_path = "results/result-v2.1.png"
+person_img = open("image.png", "rb")
+weekener_mockup_blue = open("original-weekeners/weekener-mockup-blue.png", "rb")
+weekener_mockup_orange = open("original-weekeners/weekener-mockup-orange.png", "rb")
 
-prompt = get_prompt("friendly and funny")
+images = [person_img, weekener_mockup_blue, weekener_mockup_orange]
+
+save_path = "results/result-v3.3.png"
+
+prompt = get_prompt("friendly and a bit crazy")
 
 # Generate the new image
 result = client.images.edit(
     model="gpt-image-1",
     quality="medium",
-    image=[img], 
+    image=images, 
     prompt=prompt,
     output_format="png",
     size="1024x1024",
