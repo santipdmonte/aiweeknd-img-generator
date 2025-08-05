@@ -1,0 +1,68 @@
+{
+    "style": "3D cartoon character",
+    "aesthetic": {
+      "render": "soft matte plastic",
+      "finish": "high-quality stylized 3D render with vibrant, bold colors",
+      "lighting": "soft shadows, even lighting, high contrast between figure and background"
+    },
+    "body": {
+      "shape": "rounded, compact and slightly chubby",
+      "height_ratio": "head is approximately 1/3 of total height",
+      "limbs": "short and stubby with smooth curves",
+      "posture": "dynamic and expressive",
+      "gesture_variants": ["waving", "thumbs up", "peace sign", "arms raised", "holding props"]
+    },
+    "face": {
+      "eyes": {
+        "style": "large, black, expressive with white glint highlights",
+        "shape": "oval or rounded"
+      },
+      "mouth": {
+        "style": "simple, open-smile or closed with dimples",
+        "expression_variants": ["smiling", "grinning", "winking", "neutral"]
+      },
+      "eyebrows": {
+        "style": "floating or attached, expressive",
+        "shape": "rounded or arched"
+      },
+      "blush": "optional pink or red blush on cheeks"
+    },
+    "hair": {
+      "material": "solid plastic with defined strands or soft gradients",
+      "styles": ["wavy", "short", "long straight", "curly", "stylized spikes"],
+      "colors": ["blue", "black", "brown", "gradient (e.g., pink to purple)"]
+    },
+    "clothing": {
+      "style": "modern casual, pop-culture influenced or profession-based",
+      "top_variants": ["t-shirts", "togas", "robes", "jackets", "capes"],
+      "bottom_variants": ["shorts", "pants", "skirts"],
+      "textures": "flat stylized fabric patterns",
+      "props": ["scrolls", "gavel", "megaphone", "microphone", "cash", "headphones", "glasses"],
+      "accessories": ["bags", "pins", "badges", "glasses (thick black frames)", "caps"]
+    },
+    "color_palette": {
+      "skin_tones": ["solid", "gradient (e.g., pink–purple, green–blue)"],
+      "clothing": "bold, saturated colors with playful contrast",
+      "background": "radial or gradient circular patterns, or natural scenes with shallow depth of field"
+    },
+    "themes": [
+      "Tech-savvy",
+      "Creative",
+      "Professional (e.g., lawyer, philosopher)",
+      "Fun-loving",
+      "Social influencer",
+      "Festival-goer",
+      "Award host",
+      "Explorer"
+    ],
+    "pose": "Each character should express a unique personality through pose and facial expression. Prioritize joy, engagement, playfulness, and curiosity.",
+    "environment": {
+      "type": "simple colorful background, radial gradients or shallow depth of field landscapes",
+      "elements": "floating objects, mini props, ambient glow, abstract effects"
+    },
+    "camera": {
+      "angle": "slight low or eye-level",
+      "focus": "sharp on character, blurred background"
+    }
+  }
+  

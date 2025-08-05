@@ -1,0 +1,87 @@
+{
+  "style": "3D stylized cartoon character",
+  "visual_identity": {
+    "render": "soft matte plastic",
+    "geometry": "smooth, rounded, seamless with finger-like body",
+    "proportions": {
+      "head": "very large, about 1/2 of the total body height",
+      "body": "tubular, continuous from head to legs — no visible neck or torso separation",
+      "arms_legs": "short and rounded"
+    }
+  },
+  "color_palette": {
+    "skin": [
+      "solid bright blue",
+      "purple-pink gradient",
+      "green-teal gradient",
+      "orange-violet gradient",
+      "rainbow blend",
+      "fictional shades — not human skin tones"
+    ],
+    "hair": [
+      "solid blue", "black", "pink", "gradient options"
+    ],
+    "clothing": [
+      "flat colors (e.g. black, white, teal, yellow, red)"
+    ],
+    "background": "colorful radial gradients or cartoon environments"
+  },
+  "facial_features": {
+    "eyes": {
+      "type": "large black oval eyes with white shine",
+      "position": "wide apart, low on the face"
+    },
+    "mouth": {
+      "type": "simple curved smile or open-mouth smile",
+      "position": "centrally placed, expressive"
+    },
+    "nose": "optional or minimal button-nose",
+    "eyebrows": "thick, curved, stylized — floating or attached",
+    "cheeks": "optional blush or highlights for personality"
+  },
+  "hair_styles": [
+    "wavy, sculpted like playdough",
+    "short and smooth",
+    "long cartoon-straight",
+    "gradient colored or plain"
+  ],
+  "clothing": {
+    "types": ["basic T-shirt", "cape", "robe", "shorts", "simple pants"],
+    "style": "cartoonish, low-detail clothing with minimal folds"
+  },
+  "accessories": [
+    "glasses (rounded or square thick frames)",
+    "headphones",
+    "megaphone",
+    "scroll",
+    "microphone",
+    "money bill",
+    "crossbody bag",
+    "pin or badge"
+  ],
+  "pose": [
+    "waving",
+    "thumbs up",
+    "peace sign",
+    "holding prop",
+    "jumping",
+    "standing with confident smile"
+  ],
+  "expression": [
+    "smiling widely",
+    "winking",
+    "laughing with open mouth",
+    "excited or curious face"
+  ],
+  "background": {
+    "type": "flat color or subtle gradient (circular or linear)",
+    "examples": ["pink to purple", "blue to cyan", "sunset gradient"],
+    "optional_elements": ["floating icons", "props around character", "radial glow"]
+  },
+  "camera": {
+    "angle": "slightly below eye level or straight-on",
+    "lens": "wide-angle cartoon style",
+    "focus": "sharp on character, smooth background"
+  },
+  "overall_tone": "friendly, playful, toy-like with a modern tech-vibe"
+}
