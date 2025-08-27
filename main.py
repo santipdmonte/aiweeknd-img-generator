@@ -11,8 +11,8 @@ load_dotenv()
 client = OpenAI()
 
 person_img = open("image.png", "rb")
-weekener_mockup_blue = open("original-weekeners/weekener-mockup-blue.png", "rb")
-weekener_mockup_orange = open("original-weekeners/weekener-mockup-orange.png", "rb")
+weekener_mockup_blue = open("mockup-weekeners/mockup-blue.png", "rb")
+weekener_mockup_orange = open("mockup-weekeners/mockup-orange.png", "rb")
 
 images = [person_img, weekener_mockup_blue, weekener_mockup_orange]
 
